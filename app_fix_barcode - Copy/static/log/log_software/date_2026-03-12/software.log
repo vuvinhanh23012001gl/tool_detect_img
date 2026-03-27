@@ -1,0 +1,88 @@
+2026-03-12 08:29:35,151 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-12 08:29:35,167 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-12 08:29:35,167 [INFO]:Mở luồng check COM
+2026-03-12 08:29:35,173 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:29:35,183 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-12 08:29:35,183 [INFO]:Luồng Gửi Log Run
+2026-03-12 08:29:35,183 [INFO]:Mất kết nối với Camera.
+2026-03-12 08:29:35,199 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-12 08:29:35,199 [INFO]:Luồng Gửi video Run
+2026-03-12 08:29:35,210 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-12 08:29:35,257 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-12 08:29:35,269 [INFO]:Mở luồng lắng nghe STM32
+2026-03-12 08:29:35,295 [INFO]:Mở luồng gửi STM32
+2026-03-12 08:29:36,212 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-12 08:29:39,717 [INFO]:Camera được mở thành công
+2026-03-12 08:29:39,717 [INFO]:Kết nối lại với Camera.
+2026-03-12 08:29:42,261 [WARNING]:User đăng nhập 3 3 người dùng nhập không đúng !
+2026-03-12 08:29:42,261 [INFO]:3 3False đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-12 08:29:45,430 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-12 08:31:08,918 [INFO]:Admin đăng nhập
+2026-03-12 08:31:08,920 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-12 08:32:02,175 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:32:02,245 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:32:02,266 [INFO]:KTV đã xóa sản phẩm PDYJ4NX1113842 OK.
+2026-03-12 08:32:02,266 [INFO]:KTV đã xóa sản phẩm PDYJ4NX1113842 NG.
+2026-03-12 08:32:04,657 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:32:04,722 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:32:04,732 [INFO]:KTV đã xóa sản phẩm SP02 OK.
+2026-03-12 08:32:04,732 [INFO]:KTV đã xóa sản phẩm SP02 NG.
+2026-03-12 08:32:07,196 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:32:07,252 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:32:07,258 [INFO]:KTV đã xóa sản phẩm SP03 OK.
+2026-03-12 08:32:07,259 [INFO]:KTV đã xóa sản phẩm SP03 NG.
+2026-03-12 08:32:10,149 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:32:10,205 [INFO]:Load dữ liệu list point rỗng
+2026-03-12 08:32:10,216 [INFO]:KTV đã xóa sản phẩm teqwewqeq OK.
+2026-03-12 08:32:10,216 [INFO]:KTV đã xóa sản phẩm teqwewqeq NG.
+2026-03-12 08:32:18,113 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.
+2026-03-12 08:32:31,819 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:32:31,824 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:32:31,835 [INFO]:KTV Sản phẩm STM32-F103C8T6 đã thêm sản phẩm thành công.
+2026-03-12 08:32:35,391 [INFO]:Sản phẩm được chọn là:SP01
+2026-03-12 08:33:30,372 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-12 08:33:30,380 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:33:30,384 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:33:40,721 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-12 08:33:40,729 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:33:40,733 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:33:47,238 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-12 08:33:47,244 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:33:47,250 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:33:54,875 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-12 08:33:54,882 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:33:54,887 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:33:59,810 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-12 08:33:59,819 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:33:59,825 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:34:10,651 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-12 08:34:10,685 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:34:10,690 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:34:22,145 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-12 08:34:22,178 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:34:22,183 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:35:09,711 [INFO]:KTV đã truy cập vào lấy master
+2026-03-12 08:35:56,378 [INFO]:KTV [Server] Lưu dữ liệu thành công
+2026-03-12 08:38:19,474 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:38:19,479 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:38:19,479 [INFO]:Xóa thành công Ảnh và Danh sách điểm dữ liệu Master SP01
+2026-03-12 08:38:19,479 [INFO]:Xóa không thành ảnh vẽ master SP01
+2026-03-12 08:38:19,483 [INFO]:KTV xóa master thứ 3 của SP01
+2026-03-12 08:38:34,972 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-12 08:38:34,978 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-12 08:38:34,978 [INFO]:Xóa thành công Ảnh và Danh sách điểm dữ liệu Master SP01
+2026-03-12 08:38:34,978 [INFO]:Xóa không thành ảnh vẽ master SP01
+2026-03-12 08:38:34,980 [INFO]:KTV xóa master thứ 1 của SP01
+2026-03-12 08:39:13,383 [INFO]:KTV đã vào configsoftware
+2026-03-12 08:42:04,026 [INFO]:KTV đã vào configsoftware
+2026-03-12 08:42:08,717 [INFO]:KTV đã thay đổi cấu hình log status_log_img :True,status_log_software:True status_log_product:True
+2026-03-12 08:42:28,996 [INFO]:KTV đã vào configsoftware
+2026-03-12 08:44:00,619 [INFO]:KTV đã vào configsoftware
+2026-03-12 08:44:03,273 [INFO]:KTV đã thay đổi cấu hình log status_log_img :True,status_log_software:True status_log_product:True
+2026-03-12 08:44:22,947 [INFO]:KTV đã vào configsoftware
+2026-03-12 08:45:19,236 [INFO]:KTV đã thay đổi cấu hình log status_log_img :False,status_log_software:True status_log_product:True
+2026-03-12 08:45:34,542 [INFO]:KTV đã vào configsoftware
+2026-03-12 08:45:36,839 [INFO]:KTV đã thay đổi cấu hình log status_log_img :True,status_log_software:True status_log_product:True
+2026-03-12 08:45:51,910 [INFO]:KTV đã vào configsoftware
+2026-03-12 08:46:47,876 [INFO]:KTV đã thay đổi cấu hình log status_log_img :True,status_log_software:True status_log_product:True
+2026-03-12 08:47:19,514 [INFO]:KTV đã vào configsoftware

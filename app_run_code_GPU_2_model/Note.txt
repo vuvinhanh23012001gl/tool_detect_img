@@ -1,0 +1,5 @@
+Phan nay chay voi 2 mo hinh ca buc anh . 
+Mo hinh 1 nhan dien objject mo hinh 2 nhan dien  doi tuong nhung chay tren GPU 
+master lay cho ca buc anh. 
+cho vao mo hinh yolo ca buc hinh- > sau do lay doi tuong ghep vao buc hinh chinh
+Chay tren CPU.da sua phan log imt training, log anh, sua phan, gui anh theo index

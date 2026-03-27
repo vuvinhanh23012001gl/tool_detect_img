@@ -1,0 +1,17 @@
+{
+    "name": "Hệ thống nhận diện điểm dầu",
+    "version": "v1.0",
+    "author": "Nhóm phần mềm RD-PE công ty Brother Việt Nam",
+    "path_log_img_oil": "C:\\Disk D\\Project\\Python_Check_Oil\\code_orther_machine\\try_sua_anh\\code_python_sua_phan_log_anh\\code python\\app\\static\\Product_Img_Judment",
+    "path_log_product": "C:\\Disk D\\Project\\Python_Check_Oil\\code_orther_machine\\try_sua_anh\\code_python_sua_phan_log_anh\\code python\\app\\static\\log\\log_product",
+    "path_log_software": "C:\\Disk D\\Project\\Python_Check_Oil\\code_orther_machine\\try_sua_anh\\code_python_sua_phan_log_anh\\code python\\app\\static\\log\\log_software",
+    "path_img_retraining": "C:\\Disk D\\Project\\Python_Check_Oil\\code_orther_machine\\try_sua_anh\\code_python_sua_phan_log_anh\\code python\\app\\static\\Product_Img_Retraining",
+    "open_img_retraing": true,
+    "open_log_img_oil": true,
+    "open_log_product": true,
+    "open_log_software": true,
+    "open_log_console": false,
+    "set_time_save_log_software": 1,
+    "set_time_save_log_img": 1,
+    "set_time_save_log_excell": 1
+}

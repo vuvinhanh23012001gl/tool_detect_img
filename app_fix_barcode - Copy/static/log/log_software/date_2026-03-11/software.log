@@ -1,0 +1,821 @@
+2026-03-11 09:19:12,869 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:19:12,869 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:19:12,869 [INFO]:Mở luồng check COM
+2026-03-11 09:19:12,875 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:19:12,893 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:19:12,903 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:19:12,904 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:19:12,905 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:19:12,906 [INFO]:Luồng Gửi video Run
+2026-03-11 09:19:12,917 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:19:12,971 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 09:19:13,033 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:19:13,075 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:19:13,918 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:19:19,806 [WARNING]:User đăng nhập 3 3 người dùng nhập không đúng !
+2026-03-11 09:19:19,807 [INFO]:3 3False đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 09:19:24,461 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:19:26,257 [INFO]:Admin đăng nhập
+2026-03-11 09:19:26,257 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:19:30,914 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 09:19:30,961 [DEBUG]:Kiểm tra cổng COM13 — Đang kết nối: True, Bận: False
+2026-03-11 09:19:30,995 [INFO]:Mở cổng COM thủ công COM13 baudrate 115200 thành công!
+2026-03-11 09:19:31,000 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:19:31,000 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:19:31,000 [INFO]:Mở cổng COM13 baudrate 115200 thành công và lưu cấu hình hệ thống!
+2026-03-11 09:19:31,001 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:19:31,001 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:19:31,001 [INFO]:Update thành công cổng COM
+2026-03-11 09:19:31,003 [INFO]:KTV hình cổng thành công UART
+2026-03-11 09:19:32,007 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:30:34,515 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:30:34,517 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:30:34,517 [INFO]:Mở luồng check COM
+2026-03-11 09:30:34,524 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:30:34,551 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:30:34,560 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:30:34,562 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:30:34,562 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:30:34,564 [INFO]:Luồng Gửi video Run
+2026-03-11 09:30:34,573 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:30:35,584 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:30:39,699 [INFO]:Camera được mở thành công
+2026-03-11 09:30:39,699 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:30:44,580 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 09:30:47,179 [INFO]:Admin đăng nhập
+2026-03-11 09:30:47,179 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:30:51,361 [DEBUG]:Kiểm tra cổng COM10 — Đang kết nối: True, Bận: False
+2026-03-11 09:30:51,398 [INFO]:Mở cổng COM thủ công COM10 baudrate 115200 thành công!
+2026-03-11 09:30:51,408 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:30:51,409 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:30:51,409 [INFO]:Mở cổng COM10 baudrate 115200 thành công và lưu cấu hình hệ thống!
+2026-03-11 09:30:51,411 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:30:51,413 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:30:51,413 [INFO]:Update thành công cổng COM
+2026-03-11 09:30:51,414 [INFO]:KTV hình cổng thành công UART
+2026-03-11 09:30:52,585 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:35:52,167 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:35:52,169 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:35:52,169 [INFO]:Mở luồng check COM
+2026-03-11 09:35:52,177 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:35:52,208 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:35:52,211 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:35:52,218 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:35:52,220 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:35:52,220 [INFO]:Luồng Gửi video Run
+2026-03-11 09:35:52,230 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:35:52,284 [INFO]:Mở cổng tự động thành công COM10 baudrate 115200
+2026-03-11 09:35:52,312 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:35:52,333 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:35:53,232 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:35:57,326 [INFO]:Camera được mở thành công
+2026-03-11 09:35:57,395 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:36:01,808 [INFO]:Admin đăng nhập
+2026-03-11 09:36:01,810 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:36:03,698 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:36:13,724 [INFO]:KTV đã vào configsoftware
+2026-03-11 09:40:00,227 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:40:00,227 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:40:00,227 [INFO]:Mở luồng check COM
+2026-03-11 09:40:00,238 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:40:00,262 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:40:00,270 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:40:00,275 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:40:00,275 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:40:00,275 [INFO]:Luồng Gửi video Run
+2026-03-11 09:40:00,277 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:40:01,281 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:40:05,270 [INFO]:Camera được mở thành công
+2026-03-11 09:40:05,272 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:40:09,851 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 09:40:10,969 [INFO]:Admin đăng nhập
+2026-03-11 09:40:10,969 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:40:16,565 [DEBUG]:Kiểm tra cổng COM13 — Đang kết nối: True, Bận: False
+2026-03-11 09:40:16,601 [INFO]:Mở cổng COM thủ công COM13 baudrate 115200 thành công!
+2026-03-11 09:40:16,607 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:40:16,607 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:40:16,607 [INFO]:Mở cổng COM13 baudrate 115200 thành công và lưu cấu hình hệ thống!
+2026-03-11 09:40:16,608 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:40:16,611 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:40:16,611 [INFO]:Update thành công cổng COM
+2026-03-11 09:40:16,611 [INFO]:KTV hình cổng thành công UART
+2026-03-11 09:40:17,855 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:40:18,287 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 09:40:18,338 [DEBUG]:Kiểm tra cổng COM13 — Đang kết nối: True, Bận: False
+2026-03-11 09:40:18,374 [INFO]:Mở cổng COM thủ công COM13 baudrate 115200 thành công!
+2026-03-11 09:40:18,379 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:40:18,379 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:40:18,379 [INFO]:Mở cổng COM13 baudrate 115200 thành công và lưu cấu hình hệ thống!
+2026-03-11 09:40:18,381 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:40:18,383 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:40:18,383 [INFO]:Update thành công cổng COM
+2026-03-11 09:40:18,384 [INFO]:KTV hình cổng thành công UART
+2026-03-11 09:40:19,408 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:40:36,502 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:40:36,502 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:40:36,502 [INFO]:Mở luồng check COM
+2026-03-11 09:40:36,507 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:40:36,522 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:40:36,524 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:40:36,527 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:40:36,527 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:40:36,528 [INFO]:Luồng Gửi video Run
+2026-03-11 09:40:36,534 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:40:36,598 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 09:40:36,609 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:40:36,630 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:40:37,542 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:40:41,261 [INFO]:Camera được mở thành công
+2026-03-11 09:40:41,291 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:41:20,782 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:41:20,782 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:41:20,782 [INFO]:Mở luồng check COM
+2026-03-11 09:41:20,792 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:41:20,816 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:41:20,827 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:41:20,827 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:41:20,829 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:41:20,831 [INFO]:Luồng Gửi video Run
+2026-03-11 09:41:20,839 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:41:20,899 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 09:41:20,909 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:41:20,954 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:41:21,841 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:41:25,681 [INFO]:Admin đăng nhập
+2026-03-11 09:41:25,681 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:41:25,768 [INFO]:Camera được mở thành công
+2026-03-11 09:41:25,776 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:41:29,966 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 09:41:30,021 [DEBUG]:Kiểm tra cổng COM13 — Đang kết nối: True, Bận: False
+2026-03-11 09:41:30,056 [INFO]:Mở cổng COM thủ công COM13 baudrate 115200 thành công!
+2026-03-11 09:41:30,071 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:41:30,072 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:41:30,073 [INFO]:Mở cổng COM13 baudrate 115200 thành công và lưu cấu hình hệ thống!
+2026-03-11 09:41:30,073 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:41:30,076 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:41:30,076 [INFO]:Update thành công cổng COM
+2026-03-11 09:41:30,077 [INFO]:KTV hình cổng thành công UART
+2026-03-11 09:41:32,030 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:41:32,377 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 09:41:32,430 [DEBUG]:Kiểm tra cổng COM13 — Đang kết nối: True, Bận: False
+2026-03-11 09:41:32,465 [INFO]:Mở cổng COM thủ công COM13 baudrate 115200 thành công!
+2026-03-11 09:41:32,473 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:41:32,475 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:41:32,475 [INFO]:Mở cổng COM13 baudrate 115200 thành công và lưu cấu hình hệ thống!
+2026-03-11 09:41:32,475 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:41:32,479 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:41:32,479 [INFO]:Update thành công cổng COM
+2026-03-11 09:41:32,479 [INFO]:KTV hình cổng thành công UART
+2026-03-11 09:41:33,484 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:41:33,728 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 09:41:33,786 [DEBUG]:Kiểm tra cổng COM13 — Đang kết nối: True, Bận: False
+2026-03-11 09:41:33,822 [INFO]:Mở cổng COM thủ công COM13 baudrate 115200 thành công!
+2026-03-11 09:41:33,831 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:41:33,831 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:41:33,831 [INFO]:Mở cổng COM13 baudrate 115200 thành công và lưu cấu hình hệ thống!
+2026-03-11 09:41:33,833 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:41:33,836 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:41:33,837 [INFO]:Update thành công cổng COM
+2026-03-11 09:41:33,838 [INFO]:KTV hình cổng thành công UART
+2026-03-11 09:41:34,838 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:42:26,023 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:42:26,023 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:42:26,025 [INFO]:Mở luồng check COM
+2026-03-11 09:42:26,035 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:42:26,063 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:42:26,069 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:42:26,070 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:42:26,070 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:42:26,071 [INFO]:Luồng Gửi video Run
+2026-03-11 09:42:26,072 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:42:26,141 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 09:42:26,191 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:42:26,232 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:42:27,072 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:42:31,342 [INFO]:Camera được mở thành công
+2026-03-11 09:42:31,345 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:42:35,967 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:43:17,096 [INFO]:Admin đăng nhập
+2026-03-11 09:43:17,096 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:43:24,496 [INFO]:Sản phẩm được chọn là:SP03
+2026-03-11 09:43:37,009 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.
+2026-03-11 09:44:28,783 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 09:44:28,808 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:44:28,823 [INFO]:KTV Sản phẩm PDYJ4NX1113842 đã thêm sản phẩm thành công.
+2026-03-11 09:44:36,059 [INFO]:Sản phẩm được chọn là:SP04
+2026-03-11 09:53:58,458 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 09:53:58,471 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 09:53:58,485 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:55:02,457 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 09:55:02,473 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 09:55:02,487 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:56:19,243 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 09:56:19,254 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 09:56:19,272 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:56:49,650 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 09:56:49,660 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 09:56:49,679 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:57:14,922 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:57:14,922 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:57:14,922 [INFO]:Mở luồng check COM
+2026-03-11 09:57:14,931 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:57:14,948 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:57:14,951 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:57:14,953 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:57:14,953 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:57:14,953 [INFO]:Luồng Gửi video Run
+2026-03-11 09:57:14,954 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:57:15,015 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 09:57:15,023 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:57:15,043 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:57:15,964 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:58:18,140 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:58:18,141 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:58:18,141 [INFO]:Mở luồng check COM
+2026-03-11 09:58:18,149 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:58:18,160 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:58:18,165 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:58:18,165 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:58:18,169 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:58:18,169 [INFO]:Luồng Gửi video Run
+2026-03-11 09:58:18,170 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:58:18,231 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 09:58:18,244 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:58:18,271 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:58:19,182 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:58:22,954 [INFO]:Camera được mở thành công
+2026-03-11 09:58:22,971 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:58:24,458 [INFO]:Admin đăng nhập
+2026-03-11 09:58:24,458 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:58:28,395 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 09:59:21,835 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 09:59:21,835 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 09:59:21,835 [INFO]:Mở luồng check COM
+2026-03-11 09:59:21,843 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 09:59:21,864 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 09:59:21,869 [INFO]:Luồng Gửi Log Run
+2026-03-11 09:59:21,871 [INFO]:Mất kết nối với Camera.
+2026-03-11 09:59:21,871 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 09:59:21,873 [INFO]:Luồng Gửi video Run
+2026-03-11 09:59:21,873 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 09:59:21,937 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 09:59:21,952 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 09:59:21,972 [INFO]:Mở luồng gửi STM32
+2026-03-11 09:59:22,877 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 09:59:26,409 [INFO]:Camera được mở thành công
+2026-03-11 09:59:26,475 [INFO]:Kết nối lại với Camera.
+2026-03-11 09:59:29,332 [INFO]:Admin đăng nhập
+2026-03-11 09:59:29,332 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 09:59:32,061 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:00:39,638 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:00:39,638 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:00:39,638 [INFO]:Mở luồng check COM
+2026-03-11 10:00:39,643 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:00:39,659 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:00:39,663 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:00:39,666 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:00:39,666 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:00:39,668 [INFO]:Luồng Gửi video Run
+2026-03-11 10:00:39,668 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:00:39,733 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:00:39,747 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:00:39,779 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:00:40,682 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:00:44,164 [INFO]:Camera được mở thành công
+2026-03-11 10:00:44,174 [INFO]:Kết nối lại với Camera.
+2026-03-11 10:00:45,628 [INFO]:Admin đăng nhập
+2026-03-11 10:00:45,628 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:00:49,828 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:10:48,554 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:11:30,429 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:11:30,433 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:11:30,433 [INFO]:Mở luồng check COM
+2026-03-11 10:11:30,447 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:11:30,464 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:11:30,483 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:11:30,485 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:11:30,486 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:11:30,487 [INFO]:Luồng Gửi video Run
+2026-03-11 10:11:30,487 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:11:30,539 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:11:30,576 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:11:30,622 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:11:31,487 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:11:35,676 [INFO]:Camera được mở thành công
+2026-03-11 10:11:35,696 [INFO]:Kết nối lại với Camera.
+2026-03-11 10:11:41,064 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:11:42,077 [INFO]:Admin đăng nhập
+2026-03-11 10:11:42,078 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:12:08,888 [WARNING]:Lỗi gửi dữ liệu tới STM32.
+2026-03-11 10:12:09,190 [WARNING]:Lỗi gửi dữ liệu tới STM32.
+2026-03-11 10:12:09,223 [ERROR]:Cổng COM đóng
+2026-03-11 10:12:09,252 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 10:12:10,301 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 10:12:26,217 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:12:26,217 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:12:26,217 [INFO]:Mở luồng check COM
+2026-03-11 10:12:26,242 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:12:26,256 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:12:26,277 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:12:26,279 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:12:26,281 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:12:26,281 [INFO]:Luồng Gửi video Run
+2026-03-11 10:12:26,281 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:12:26,332 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:12:26,369 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:12:26,404 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:12:27,293 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:12:31,178 [INFO]:Camera được mở thành công
+2026-03-11 10:12:31,186 [INFO]:Kết nối lại với Camera.
+2026-03-11 10:12:35,121 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:12:36,925 [INFO]:Admin đăng nhập
+2026-03-11 10:12:36,925 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:13:58,204 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:13:58,204 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:13:58,204 [INFO]:Mở luồng check COM
+2026-03-11 10:13:58,221 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:14:07,032 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:14:07,033 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:14:07,033 [INFO]:Mở luồng check COM
+2026-03-11 10:14:07,037 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:14:07,052 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:14:07,063 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:14:07,063 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:14:07,063 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:14:07,063 [INFO]:Luồng Gửi video Run
+2026-03-11 10:14:07,063 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:14:07,124 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:14:07,139 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:14:07,160 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:14:08,067 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:14:12,228 [INFO]:Camera được mở thành công
+2026-03-11 10:14:12,250 [INFO]:Kết nối lại với Camera.
+2026-03-11 10:14:13,253 [INFO]:Admin đăng nhập
+2026-03-11 10:14:13,255 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:14:35,056 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:14:35,056 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:14:35,059 [INFO]:Mở luồng check COM
+2026-03-11 10:14:35,064 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:14:35,080 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:14:35,085 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:14:35,086 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:14:35,087 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:14:35,088 [INFO]:Luồng Gửi video Run
+2026-03-11 10:14:35,088 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:14:36,092 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:14:43,148 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 10:14:58,485 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:14:58,485 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:14:58,490 [INFO]:Mở luồng check COM
+2026-03-11 10:14:58,496 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:14:58,510 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:14:58,512 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:14:58,514 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:14:58,514 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:14:58,514 [INFO]:Luồng Gửi video Run
+2026-03-11 10:14:58,516 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:14:59,525 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:15:03,976 [INFO]:Admin đăng nhập
+2026-03-11 10:15:03,977 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:15:07,196 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 10:15:15,770 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:15:15,770 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:15:15,770 [INFO]:Mở luồng check COM
+2026-03-11 10:15:15,776 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:15:15,791 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:15:15,796 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:15:15,797 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:15:15,797 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:15:15,797 [INFO]:Luồng Gửi video Run
+2026-03-11 10:15:15,797 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:15:15,881 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:15:15,968 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:15:16,017 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:15:16,812 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:15:26,220 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:15:27,359 [INFO]:Admin đăng nhập
+2026-03-11 10:15:27,361 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:16:37,916 [WARNING]:Lỗi gửi dữ liệu tới STM32.
+2026-03-11 10:16:38,218 [WARNING]:Lỗi gửi dữ liệu tới STM32.
+2026-03-11 10:16:38,523 [WARNING]:Lỗi gửi dữ liệu tới STM32.
+2026-03-11 10:16:38,562 [ERROR]:Cổng COM đóng
+2026-03-11 10:16:38,605 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 10:16:39,636 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 10:17:40,061 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:17:40,061 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:17:40,063 [INFO]:Mở luồng check COM
+2026-03-11 10:17:40,063 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:17:40,082 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:17:40,088 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:17:40,088 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:17:40,089 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:17:40,089 [INFO]:Luồng Gửi video Run
+2026-03-11 10:17:40,091 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:17:40,156 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:17:40,171 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:17:40,191 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:17:41,100 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:17:48,515 [INFO]:Admin đăng nhập
+2026-03-11 10:17:48,515 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:17:49,954 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:19:06,174 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:19:06,174 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:19:06,174 [INFO]:Mở luồng check COM
+2026-03-11 10:19:06,191 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:19:06,208 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:19:06,212 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:19:06,212 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:19:06,213 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:19:06,213 [INFO]:Luồng Gửi video Run
+2026-03-11 10:19:06,214 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:19:06,274 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:19:06,285 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:19:06,312 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:19:07,218 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:19:14,194 [INFO]:Admin đăng nhập
+2026-03-11 10:19:14,194 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:19:16,247 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:20:17,812 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:20:17,812 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:20:17,812 [INFO]:Mở luồng check COM
+2026-03-11 10:20:17,824 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:20:17,836 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:20:17,845 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:20:17,845 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:20:17,846 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:20:17,847 [INFO]:Luồng Gửi video Run
+2026-03-11 10:20:17,849 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:20:17,913 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:20:17,925 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:20:17,941 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:20:18,853 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:20:28,692 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:20:35,824 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:20:35,895 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:20:35,902 [INFO]:KTV đã xóa sản phẩm SP04 OK.
+2026-03-11 10:20:35,903 [INFO]:KTV đã xóa sản phẩm SP04 NG.
+2026-03-11 10:20:44,752 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.
+2026-03-11 10:23:59,534 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:23:59,547 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:23:59,561 [INFO]:KTV Sản phẩm PDYJ4NX1113842 đã thêm sản phẩm thành công.
+2026-03-11 10:24:07,766 [INFO]:Sản phẩm được chọn là:PDYJ4NX1113842
+2026-03-11 10:24:20,302 [INFO]:Sản phẩm được chọn là:PDYJ4NX1113842
+2026-03-11 10:26:01,284 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 10:26:01,284 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 10:26:01,284 [INFO]:Mở luồng check COM
+2026-03-11 10:26:01,284 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:26:01,307 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 10:26:01,314 [INFO]:Luồng Gửi Log Run
+2026-03-11 10:26:01,314 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:26:01,314 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 10:26:01,315 [INFO]:Luồng Gửi video Run
+2026-03-11 10:26:01,315 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 10:26:01,380 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 10:26:01,393 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 10:26:01,413 [INFO]:Mở luồng gửi STM32
+2026-03-11 10:26:02,322 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 10:26:05,892 [INFO]:Camera được mở thành công
+2026-03-11 10:26:05,900 [INFO]:Kết nối lại với Camera.
+2026-03-11 10:26:10,208 [INFO]:Admin đăng nhập
+2026-03-11 10:26:10,209 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 10:26:11,633 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 10:26:15,008 [INFO]:Sản phẩm được chọn là:PDYJ4NX1113842
+2026-03-11 10:29:12,551 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:29:12,564 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:29:12,587 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:29:46,419 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:29:46,428 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:29:46,442 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:30:45,306 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:30:45,318 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:30:45,333 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:31:06,137 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:31:06,148 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:31:06,164 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:32:27,276 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:32:27,283 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:32:27,299 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:32:53,905 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:32:53,914 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:32:53,928 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:33:04,364 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:33:04,375 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:33:04,387 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:35:20,471 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 10:35:20,481 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:35:20,496 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:36:29,332 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.
+2026-03-11 10:36:33,196 [INFO]:Sản phẩm được chọn là:SP02
+2026-03-11 10:36:36,510 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.
+2026-03-11 10:36:52,512 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 10:36:52,523 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 10:36:52,532 [INFO]:KTV Sản phẩm ưeqwe đã thêm sản phẩm thành công.
+2026-03-11 10:36:57,518 [INFO]:Sản phẩm được chọn là:teqwewqeq
+2026-03-11 10:37:35,378 [ERROR]:Cổng COM đóng
+2026-03-11 10:37:35,391 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 10:37:36,298 [INFO]:Mất kết nối với Camera.
+2026-03-11 10:37:36,461 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 12:52:16,398 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 12:52:16,398 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 12:52:16,398 [INFO]:Mở luồng check COM
+2026-03-11 12:52:16,416 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 12:52:16,439 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 12:52:16,445 [INFO]:Luồng Gửi Log Run
+2026-03-11 12:52:16,446 [INFO]:Mất kết nối với Camera.
+2026-03-11 12:52:16,446 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 12:52:16,447 [INFO]:Luồng Gửi video Run
+2026-03-11 12:52:16,448 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 12:52:16,495 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 12:52:16,519 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 12:52:16,544 [INFO]:Mở luồng gửi STM32
+2026-03-11 12:52:17,458 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 12:52:21,268 [INFO]:Camera được mở thành công
+2026-03-11 12:52:21,272 [INFO]:Kết nối lại với Camera.
+2026-03-11 12:52:25,905 [INFO]:Admin đăng nhập
+2026-03-11 12:52:25,906 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 12:52:28,507 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 12:52:28,753 [INFO]:Sản phẩm được chọn là:teqwewqeq
+2026-03-11 12:52:32,911 [INFO]:Sản phẩm được chọn là:teqwewqeq
+2026-03-11 13:09:49,916 [WARNING]:Lỗi gửi dữ liệu tới STM32.
+2026-03-11 13:09:50,006 [ERROR]:Cổng COM đóng
+2026-03-11 13:09:50,144 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 13:09:51,127 [INFO]:Mất kết nối với Camera.
+2026-03-11 13:09:53,064 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 16:50:06,568 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 16:50:06,572 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 16:50:06,572 [INFO]:Mở luồng check COM
+2026-03-11 16:50:06,578 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 16:50:06,598 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 16:50:06,603 [INFO]:Luồng Gửi Log Run
+2026-03-11 16:50:06,604 [INFO]:Mất kết nối với Camera.
+2026-03-11 16:50:06,604 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 16:50:06,604 [INFO]:Luồng Gửi video Run
+2026-03-11 16:50:06,605 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 16:50:06,665 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 16:50:06,719 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 16:50:06,749 [INFO]:Mở luồng gửi STM32
+2026-03-11 16:50:07,608 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 16:50:11,927 [INFO]:Camera được mở thành công
+2026-03-11 16:50:11,928 [INFO]:Kết nối lại với Camera.
+2026-03-11 16:50:20,548 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 16:50:23,559 [WARNING]:User đăng nhập bivnrdp bivnrdp người dùng nhập không đúng !
+2026-03-11 16:50:23,559 [INFO]:bivnrdp bivnrdpFalse đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 16:50:25,645 [INFO]:Admin đăng nhập
+2026-03-11 16:50:25,645 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 16:50:30,427 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.
+2026-03-11 16:50:39,978 [INFO]:Sản phẩm được chọn là:PDYJ4NX1113842
+2026-03-11 16:51:18,047 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 16:51:18,054 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 16:51:18,069 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 16:51:29,346 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 16:51:29,354 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 16:51:29,364 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 16:52:05,126 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.
+2026-03-11 16:53:43,873 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 16:53:43,873 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 16:53:43,873 [INFO]:Mở luồng check COM
+2026-03-11 16:53:43,879 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 16:53:43,892 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 16:53:43,898 [INFO]:Luồng Gửi Log Run
+2026-03-11 16:53:43,899 [INFO]:Mất kết nối với Camera.
+2026-03-11 16:53:43,899 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 16:53:43,900 [INFO]:Luồng Gửi video Run
+2026-03-11 16:53:43,901 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 16:53:43,967 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 16:53:43,981 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 16:53:44,001 [INFO]:Mở luồng gửi STM32
+2026-03-11 16:53:44,900 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 16:53:48,552 [INFO]:Camera được mở thành công
+2026-03-11 16:53:48,554 [INFO]:Kết nối lại với Camera.
+2026-03-11 16:53:54,346 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 16:53:54,769 [INFO]:Admin đăng nhập
+2026-03-11 16:53:54,769 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 16:55:47,128 [WARNING]:Chụp ảnh thất bại. Do camera chưa hoạt động. Hoặc mất kết nối.
+2026-03-11 16:55:47,135 [INFO]:đã lưu dữ liệu điểm chạy của sản phẩm này
+2026-03-11 16:55:47,145 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 16:56:20,500 [INFO]:KTV đã truy cập vào lấy master
+2026-03-11 16:58:17,264 [INFO]:KTV [Server] Lưu dữ liệu thành công
+2026-03-11 16:58:55,762 [INFO]:Sản phẩm được chọn là:PDYJ4NX1113842
+2026-03-11 16:59:06,500 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 16:59:06,500 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 16:59:06,500 [INFO]:Mở luồng check COM
+2026-03-11 16:59:06,500 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 16:59:06,527 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 16:59:06,531 [INFO]:Luồng Gửi Log Run
+2026-03-11 16:59:06,533 [INFO]:Mất kết nối với Camera.
+2026-03-11 16:59:06,533 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 16:59:06,534 [INFO]:Luồng Gửi video Run
+2026-03-11 16:59:06,534 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 16:59:06,601 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 16:59:06,614 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 16:59:06,641 [INFO]:Mở luồng gửi STM32
+2026-03-11 16:59:07,535 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 16:59:11,119 [INFO]:Camera được mở thành công
+2026-03-11 16:59:11,159 [INFO]:Kết nối lại với Camera.
+2026-03-11 16:59:12,862 [INFO]:Admin đăng nhập
+2026-03-11 16:59:12,863 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 16:59:16,729 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 16:59:59,658 [INFO]:KTV đã vào configsoftware
+2026-03-11 17:00:02,624 [INFO]:KTV đã thay đổi cấu hình log status_log_img :True,status_log_software:True status_log_product:True
+2026-03-11 17:00:12,538 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 17:00:12,538 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 17:00:12,538 [INFO]:Mở luồng check COM
+2026-03-11 17:00:12,554 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 17:00:12,570 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 17:00:12,570 [INFO]:Luồng Gửi Log Run
+2026-03-11 17:00:12,581 [INFO]:Mất kết nối với Camera.
+2026-03-11 17:00:12,582 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 17:00:12,582 [INFO]:Luồng Gửi video Run
+2026-03-11 17:00:12,589 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 17:00:12,642 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 17:00:12,658 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 17:00:12,678 [INFO]:Mở luồng gửi STM32
+2026-03-11 17:00:13,597 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 17:00:17,184 [INFO]:Camera được mở thành công
+2026-03-11 17:00:17,186 [INFO]:Kết nối lại với Camera.
+2026-03-11 17:00:22,789 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 17:00:40,323 [WARNING]:User đăng nhập bivnrdp bivnrdp người dùng nhập không đúng !
+2026-03-11 17:00:40,323 [INFO]:bivnrdp bivnrdpFalse đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 17:00:44,589 [INFO]:Admin đăng nhập
+2026-03-11 17:00:44,590 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 17:05:28,345 [ERROR]:Cổng COM đóng
+2026-03-11 17:05:28,380 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 17:05:29,233 [INFO]:Mất kết nối với Camera.
+2026-03-11 17:05:29,376 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 18:58:23,741 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 18:58:23,741 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 18:58:23,741 [INFO]:Mở luồng check COM
+2026-03-11 18:58:23,741 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 18:58:23,766 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 18:58:23,780 [INFO]:Luồng Gửi Log Run
+2026-03-11 18:58:23,781 [INFO]:Mất kết nối với Camera.
+2026-03-11 18:58:23,781 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 18:58:23,781 [INFO]:Luồng Gửi video Run
+2026-03-11 18:58:23,791 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 18:58:23,841 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 18:58:23,866 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 18:58:23,923 [INFO]:Mở luồng gửi STM32
+2026-03-11 18:58:24,804 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 18:58:29,013 [INFO]:Camera được mở thành công
+2026-03-11 18:58:29,077 [INFO]:Kết nối lại với Camera.
+2026-03-11 18:58:31,982 [WARNING]:User đăng nhập 1 1 người dùng nhập không đúng !
+2026-03-11 18:58:31,982 [INFO]:1 1False đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 18:58:35,193 [WARNING]:User đăng nhập 3 3 người dùng nhập không đúng !
+2026-03-11 18:58:35,193 [INFO]:3 3False đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 18:58:38,911 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 18:58:43,773 [WARNING]:User đăng nhập bivnrdp bivnrdp người dùng nhập không đúng !
+2026-03-11 18:58:43,774 [INFO]:bivnrdp bivnrdpFalse đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 18:58:48,699 [INFO]:Admin đăng nhập
+2026-03-11 18:58:48,699 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 18:59:20,901 [INFO]:Người dùng nhấn reset sản phẩm trên truyền
+2026-03-11 19:00:28,707 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 19:00:28,707 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 19:00:28,707 [INFO]:Mở luồng check COM
+2026-03-11 19:00:28,728 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 19:00:28,742 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 19:00:28,755 [INFO]:Luồng Gửi Log Run
+2026-03-11 19:00:28,759 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:00:28,759 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 19:00:28,759 [INFO]:Luồng Gửi video Run
+2026-03-11 19:00:28,760 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 19:00:28,816 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 19:00:28,823 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 19:00:28,848 [INFO]:Mở luồng gửi STM32
+2026-03-11 19:00:29,767 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 19:00:33,329 [INFO]:Camera được mở thành công
+2026-03-11 19:00:33,329 [INFO]:Kết nối lại với Camera.
+2026-03-11 19:00:36,867 [WARNING]:User đăng nhập bivnrdp bivnrdp người dùng nhập không đúng !
+2026-03-11 19:00:36,868 [INFO]:bivnrdp bivnrdpFalse đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 19:00:39,347 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 19:00:40,022 [INFO]:Admin đăng nhập
+2026-03-11 19:00:40,023 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 19:01:26,810 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 19:01:26,826 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 19:01:26,826 [INFO]:Mở luồng check COM
+2026-03-11 19:01:26,826 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 19:01:26,842 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 19:01:26,842 [INFO]:Luồng Gửi Log Run
+2026-03-11 19:01:26,842 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:01:26,855 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 19:01:26,855 [INFO]:Luồng Gửi video Run
+2026-03-11 19:01:26,864 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 19:01:26,920 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 19:01:26,935 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 19:01:26,949 [INFO]:Mở luồng gửi STM32
+2026-03-11 19:01:27,866 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 19:01:31,533 [INFO]:Kết nối lại với Camera.
+2026-03-11 19:01:31,533 [INFO]:Camera được mở thành công
+2026-03-11 19:01:32,570 [WARNING]:User đăng nhập bivnrdp bivnrdp người dùng nhập không đúng !
+2026-03-11 19:01:32,570 [INFO]:bivnrdp bivnrdpFalse đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 19:01:36,038 [INFO]:Admin đăng nhập
+2026-03-11 19:01:36,038 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 19:01:37,938 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 19:02:32,131 [INFO]:KTV đã vào configsoftware
+2026-03-11 19:02:33,520 [INFO]:KTV đã thay đổi cấu hình log status_log_img :True,status_log_software:True status_log_product:True
+2026-03-11 19:02:50,171 [WARNING]:Lỗi gửi dữ liệu tới STM32.
+2026-03-11 19:02:50,471 [ERROR]:Cổng COM đóng
+2026-03-11 19:02:50,519 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2026-03-11 19:02:51,000 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:02:53,065 [INFO]:Đóng luồng nghe nhận STM32
+2026-03-11 19:06:54,244 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 19:06:54,244 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 19:06:54,244 [INFO]:Mở luồng check COM
+2026-03-11 19:06:54,260 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 19:06:54,260 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 19:06:54,289 [INFO]:Luồng Gửi Log Run
+2026-03-11 19:06:54,290 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:06:54,290 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 19:06:54,290 [INFO]:Luồng Gửi video Run
+2026-03-11 19:06:54,291 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 19:06:54,347 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 19:06:54,361 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 19:06:54,389 [INFO]:Mở luồng gửi STM32
+2026-03-11 19:06:55,305 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 19:06:58,885 [INFO]:Camera được mở thành công
+2026-03-11 19:06:58,917 [INFO]:Kết nối lại với Camera.
+2026-03-11 19:07:04,772 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 19:07:07,336 [INFO]:Admin đăng nhập
+2026-03-11 19:07:07,336 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 19:07:41,370 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 19:07:41,371 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 19:07:41,371 [INFO]:Mở luồng check COM
+2026-03-11 19:07:41,378 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 19:07:41,389 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 19:07:41,394 [INFO]:Luồng Gửi Log Run
+2026-03-11 19:07:41,396 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:07:41,397 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 19:07:41,397 [INFO]:Luồng Gửi video Run
+2026-03-11 19:07:41,397 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 19:07:41,464 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 19:07:41,480 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 19:07:41,496 [INFO]:Mở luồng gửi STM32
+2026-03-11 19:07:42,403 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 19:07:45,939 [INFO]:Camera được mở thành công
+2026-03-11 19:07:45,939 [INFO]:Kết nối lại với Camera.
+2026-03-11 19:07:54,385 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 19:16:17,451 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 19:16:17,452 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 19:16:17,452 [INFO]:Mở luồng check COM
+2026-03-11 19:16:17,453 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 19:16:17,470 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 19:16:17,479 [INFO]:Luồng Gửi Log Run
+2026-03-11 19:16:17,483 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:16:17,483 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 19:16:17,483 [INFO]:Luồng Gửi video Run
+2026-03-11 19:16:17,483 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 19:16:17,543 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 19:16:17,559 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 19:16:17,578 [INFO]:Mở luồng gửi STM32
+2026-03-11 19:16:18,490 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 19:16:22,238 [INFO]:Camera được mở thành công
+2026-03-11 19:16:22,257 [INFO]:Kết nối lại với Camera.
+2026-03-11 19:16:26,633 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 19:16:54,096 [INFO]:Admin đăng nhập
+2026-03-11 19:16:54,098 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 19:17:22,134 [INFO]:Admin đăng nhập
+2026-03-11 19:17:22,135 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 19:17:27,537 [INFO]:KTV đã vào configsoftware
+2026-03-11 19:17:30,241 [INFO]:KTV đã thay đổi cấu hình log status_log_img :True,status_log_software:True status_log_product:True
+2026-03-11 19:17:42,939 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 19:17:42,939 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 19:17:42,939 [INFO]:Mở luồng check COM
+2026-03-11 19:17:42,939 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 19:17:42,958 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 19:17:42,971 [INFO]:Luồng Gửi Log Run
+2026-03-11 19:17:42,975 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:17:42,976 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 19:17:42,976 [INFO]:Luồng Gửi video Run
+2026-03-11 19:17:42,986 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 19:17:43,045 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 19:17:43,057 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 19:17:43,073 [INFO]:Mở luồng gửi STM32
+2026-03-11 19:17:43,999 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 19:17:47,384 [INFO]:Camera được mở thành công
+2026-03-11 19:17:47,413 [INFO]:Kết nối lại với Camera.
+2026-03-11 19:17:51,050 [INFO]:Admin đăng nhập
+2026-03-11 19:17:51,050 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 19:17:53,111 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 19:25:24,567 [WARNING]:Đã cấu hình cổng Com trước đó.Kiểm tra dữ liệu hợp lệ.
+2026-03-11 19:25:24,569 [INFO]:Port được cài đặt thông số cấu hình
+2026-03-11 19:25:24,569 [INFO]:Mở luồng check COM
+2026-03-11 19:25:24,575 [INFO]:Load dữ liệu list point thành công. Có dữ liệu trong File
+2026-03-11 19:25:24,582 [INFO]:--------------------------------Bắt đầu mở phần mềm----------------------------------------------
+2026-03-11 19:25:24,600 [INFO]:Luồng Gửi Log Run
+2026-03-11 19:25:24,602 [INFO]:Mất kết nối với Camera.
+2026-03-11 19:25:24,602 [INFO]:Luồng Gửi ảnh Data và Result
+2026-03-11 19:25:24,602 [INFO]:Luồng Gửi video Run
+2026-03-11 19:25:24,608 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2026-03-11 19:25:24,660 [INFO]:Mở cổng tự động thành công COM13 baudrate 115200
+2026-03-11 19:25:24,670 [INFO]:Mở luồng lắng nghe STM32
+2026-03-11 19:25:24,685 [INFO]:Mở luồng gửi STM32
+2026-03-11 19:25:25,613 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2026-03-11 19:25:29,100 [INFO]:Camera được mở thành công
+2026-03-11 19:25:29,151 [INFO]:Kết nối lại với Camera.
+2026-03-11 19:25:34,952 [INFO]:Kết nối thành công mới STM32 main_pc
+2026-03-11 19:25:42,996 [WARNING]:User đăng nhập 3 3 người dùng nhập không đúng !
+2026-03-11 19:25:42,996 [INFO]:3 3False đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 19:25:50,746 [WARNING]:User đăng nhập bivnrdpe 3bivnrdpe người dùng nhập không đúng !
+2026-03-11 19:25:50,747 [INFO]:bivnrdpe 3bivnrdpeFalse đăng nhập thất bại do sai tên mật khẩu tài khoản
+2026-03-11 19:25:52,523 [INFO]:Admin đăng nhập
+2026-03-11 19:25:52,524 [INFO]:bivnrdpe bivnrdpeTrue đăng nhập thành công
+2026-03-11 19:25:56,078 [INFO]:KTV đã nhấn vào thêm sản phẩm mới.

@@ -1,0 +1,142 @@
+{
+    "SP01": {
+        "0": {
+            "shapes": [
+                {
+                    "color": "blue",
+                    "kich_thuoc_max": 6,
+                    "kich_thuoc_min": 1,
+                    "mode": "min",
+                    "so_diem_dau": 1,
+                    "ten_hinh_min": "1",
+                    "type": "rect",
+                    "x1": 0.3667168674698795,
+                    "x2": 0.776355421686747,
+                    "y1": 0.1710843373493976,
+                    "y2": 0.6843373493975904
+                }
+            ]
+        },
+        "1": {
+            "shapes": [
+                {
+                    "color": "blue",
+                    "kich_thuoc_max": 6,
+                    "kich_thuoc_min": 1,
+                    "mode": "min",
+                    "so_diem_dau": 1,
+                    "ten_hinh_min": "1",
+                    "type": "rect",
+                    "x1": 0.33509036144578314,
+                    "x2": 0.6897590361445783,
+                    "y1": 0.6180722891566265,
+                    "y2": 0.8891566265060241
+                }
+            ]
+        },
+        "2": {
+            "shapes": [
+                {
+                    "color": "blue",
+                    "kich_thuoc_max": 6,
+                    "kich_thuoc_min": 1,
+                    "mode": "min",
+                    "so_diem_dau": 1,
+                    "ten_hinh_min": "1",
+                    "type": "rect",
+                    "x1": 0.19201807228915663,
+                    "x2": 0.5225903614457831,
+                    "y1": 0.28313253012048195,
+                    "y2": 0.5987951807228916
+                }
+            ]
+        },
+        "3": {
+            "shapes": [
+                {
+                    "color": "blue",
+                    "kich_thuoc_max": 6,
+                    "kich_thuoc_min": 1,
+                    "mode": "min",
+                    "so_diem_dau": 1,
+                    "ten_hinh_min": "1",
+                    "type": "rect",
+                    "x1": 0.27710843373493976,
+                    "x2": 0.4871987951807229,
+                    "y1": 0.04819277108433735,
+                    "y2": 0.38674698795180723
+                }
+            ]
+        },
+        "4": {
+            "shapes": [
+                {
+                    "color": "blue",
+                    "kich_thuoc_max": 6,
+                    "kich_thuoc_min": 1,
+                    "mode": "min",
+                    "so_diem_dau": 1,
+                    "ten_hinh_min": "1",
+                    "type": "rect",
+                    "x1": 0.42018072289156627,
+                    "x2": 0.7688253012048193,
+                    "y1": 0.4987951807228916,
+                    "y2": 0.891566265060241
+                }
+            ]
+        },
+        "5": {
+            "shapes": [
+                {
+                    "color": "blue",
+                    "kich_thuoc_max": 3,
+                    "kich_thuoc_min": 2,
+                    "mode": "min",
+                    "so_diem_dau": 1,
+                    "ten_hinh_min": "1",
+                    "type": "rect",
+                    "x1": 0.10768072289156627,
+                    "x2": 0.35918674698795183,
+                    "y1": 0.09397590361445783,
+                    "y2": 0.40240963855421685
+                }
+            ]
+        },
+        "6": {
+            "shapes": [
+                {
+                    "type": "rect",
+                    "x1": 0.5753012048192772,
+                    "y1": 0.5084337349397591,
+                    "x2": 0.8516566265060241,
+                    "y2": 0.8939759036144578,
+                    "mode": "min",
+                    "color": "blue",
+                    "ten_hinh_min": "1",
+                    "so_diem_dau": 1,
+                    "kich_thuoc_min": 1,
+                    "kich_thuoc_max": 3
+                }
+            ]
+        }
+    },
+    "01": {
+        "0": {
+            "shapes": [
+                {
+                    "type": "rect",
+                    "x1": 0.3855421686746988,
+                    "y1": 0.37349397590361444,
+                    "x2": 0.6129518072289156,
+                    "y2": 0.6578313253012048,
+                    "mode": "min",
+                    "color": "blue",
+                    "ten_hinh_min": "1",
+                    "so_diem_dau": 2,
+                    "kich_thuoc_min": 1,
+                    "kich_thuoc_max": 6
+                }
+            ]
+        }
+    }
+}

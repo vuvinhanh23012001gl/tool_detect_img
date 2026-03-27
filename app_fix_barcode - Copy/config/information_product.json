@@ -1,0 +1,19 @@
+{
+    "name": "Hệ thống nhận diện điểm dầu",
+    "version": "v1.0",
+    "author": "Nhóm phần mềm RD-PE công ty Brother Việt Nam",
+    "path_log_img_oil": "c:\\Users\\anhuv\\Desktop\\code\\app_run_code_CPU_1_model_cut_master\\app_fix_barcode\\static\\Product_Img_Judment",
+    "path_log_product": "c:\\Users\\anhuv\\Desktop\\code\\app_run_code_CPU_1_model_cut_master\\app_fix_barcode\\static\\log\\log_product",
+    "path_log_software": "c:\\Users\\anhuv\\Desktop\\code\\app_run_code_CPU_1_model_cut_master\\app_fix_barcode\\static\\log\\log_software",
+    "path_img_retraining": "c:\\Users\\anhuv\\Desktop\\code\\app_run_code_CPU_1_model_cut_master\\app_fix_barcode\\static\\Product_Img_Retraining",
+    "open_img_retraing": false,
+    "open_log_img_oil": false,
+    "open_log_product": false,
+    "open_log_software": false,
+    "open_log_console": false,
+    "mode_train": true,
+    "set_time_save_log_software": 1,
+    "set_time_save_log_img": 1,
+    "set_time_save_log_excell": 1,
+    "set_size_point_adjust": 1.0
+}

@@ -1,0 +1,80 @@
+{
+    "SP01": {
+        "type_id": "SP01",
+        "type_name": "STM32-F103C8T6",
+        "description": "23-09-2001 Sản xuất năm 1991",
+        "len": 7,
+        "xyz": [
+            200,
+            200,
+            200
+        ],
+        "path_img_product": "static/Product_Photo/IMG_SP01.png",
+        "path_img_master": "static/Master_Photo/Master_SP01",
+        "point_check": [
+            {
+                "x": 56,
+                "y": 32,
+                "z": 5,
+                "brightness": 80
+            },
+            {
+                "x": 58,
+                "y": 51,
+                "z": 4,
+                "brightness": 80
+            },
+            {
+                "x": 63,
+                "y": 67,
+                "z": 4,
+                "brightness": 80
+            },
+            {
+                "x": 63,
+                "y": 73,
+                "z": 4,
+                "brightness": 80
+            },
+            {
+                "x": 53,
+                "y": 73,
+                "z": 4,
+                "brightness": 80
+            },
+            {
+                "x": 69,
+                "y": 73,
+                "z": 4,
+                "brightness": 80
+            },
+            {
+                "x": 50,
+                "y": 73,
+                "z": 4,
+                "brightness": 80
+            }
+        ]
+    },
+    "01": {
+        "type_id": "01",
+        "type_name": "STM32-F103C8T6",
+        "description": "23-09-2001 Sản xuất năm 1991",
+        "len": 1,
+        "xyz": [
+            200,
+            200,
+            202
+        ],
+        "path_img_product": "static/Product_Photo/IMG_01.png",
+        "path_img_master": "static/Master_Photo/Master_01",
+        "point_check": [
+            {
+                "x": 43,
+                "y": 41,
+                "z": 5,
+                "brightness": 80
+            }
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+[
+    {
+        "first_name": "Vũ Vinh",
+        "last_name": "Ánh",
+        "user_name": "1",
+        "use_password": "1",
+        "line": "VNXX2071",
+        "usine": "F4"
+    },
+    {
+        "first_name": "Dương",
+        "last_name": "Nguyễn Văn",
+        "user_name": "abc",
+        "use_password": "123",
+        "line": "W0001",
+        "usine": "F4"
+    }
+]

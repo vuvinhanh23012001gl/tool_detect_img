@@ -1,0 +1,2 @@
+labelImg.exe
+pause
